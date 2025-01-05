@@ -11,6 +11,6 @@ Here's what I did to run Wow on a M1 Macbook pro:
 3. Move the Wow folder from your host to the Virtual Machine
 4. Then Go to Vmware fusion > Virtual Machine > Network Adapter > Host only (this way your virtual machine will only connect to your host)
 5. On your host open a terminal and type `ifconfig` and look at your host IP address (probably under **bridge100** or something like that, and should be something like 192.168.X.X )
-6. Inside the folder of your Wow client edit the `realmist.wtf` to `set realmist <YOUR_HOST_IP_ADDRESS>`
+6. Inside the folder of your Wow client edit the `realmlist.wtf` to `set realmlist <YOUR_HOST_IP_ADDRESS>`
 7. Run the Elixir server on your host
 8. Open your Wow client on your Virtual machine and you're good to go!
