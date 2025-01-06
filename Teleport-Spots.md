@@ -1,3 +1,5 @@
+Here are some neat locations to teleport to:
+
 ```markdown
 # GM Island
 .go xyz 16222.1 16252.1 12.5 1
