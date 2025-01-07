@@ -54,7 +54,7 @@ Starting areas:
 
 Dungeon entrances:
 
-```
+```markdown
 # Deadmines
 .go xyz -11209.6 1666.53 24.697 0
 
@@ -82,7 +82,7 @@ Dungeon entrances:
 
 Inside dungeons:
 
-```
+```markdown
 # Scarlet Monastery (Cathedral)
 .go xyz 854.148 1320.27 18.6732 189
 .go xyz 1154.26 1401.33 32.53 189
