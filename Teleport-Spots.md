@@ -103,4 +103,7 @@ Inside dungeons:
 # Stratholme
 .go xyz 3395.09 -3380.25 142.702 329
 .go xyz 4044.34 -3339.27 115.060 329
+
+# Ragefire Chasm
+.go xyz -8.23 -43.26 -21.81 389
 ```
