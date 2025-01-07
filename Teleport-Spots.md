@@ -24,6 +24,9 @@ Here are some neat locations to teleport to:
 
 # Newman's Landing
 .go xyz -6379.61 1260.49 7.18 0
+
+# Scholomance Roof
+.go xyz 1269.23 -2556.93 123.34 0
 ```
 
 Starting areas:
@@ -47,4 +50,43 @@ Starting areas:
 # Tauren (Red Cloud Mesa)
 .go xyz -2917.58 -257.98 52.9968 1
 
+```
+
+Dungeon entrances:
+
+```
+# Deadmines
+.go xyz -11209.6 1666.53 24.697 0
+
+# Wailing Caverns
+.go xyz -731.607 -2218.41 17.0281 1
+
+# Shadowfang Keep
+.go xyz -234.47 1563.74 76.8921 0
+
+# Blackfathom Deeps
+.go xyz 4247.68 740.68 -24.61 1
+
+# Zul'Farrak
+.go xyz -6799.98 -2893.02 9.00398 1
+
+# Maraudon
+.go xyz -1421.02 2902.48 137.415 1
+
+# Stratholme
+.go xyz 3358.82 -3379.03 144.78 0
+
+# Scholomance
+.go xyz 1267.45 -2552.6 94.095 0
+```
+
+Inside dungeons:
+
+```
+# Scarlet Monastery (Cathedral)
+.go xyz 854.148 1320.27 18.6732 189
+.go xyz 1154.26 1401.33 32.53 189
+
+# Blackwing Lair
+.go xyz -7558.56 -1199.23 478.185 469
 ```
