@@ -89,4 +89,18 @@ Inside dungeons:
 
 # Blackwing Lair
 .go xyz -7558.56 -1199.23 478.185 469
+
+# Deadmines
+.go xyz -64.63 -820.80 41.12 36
+
+# Shadowfang Keep
+.go xyz -228.19 2110.56 76.89 33
+.go xyz -148.19 2165.49 128.85 33
+
+# Zul'Gurub
+.go xyz -11969.9 -1646.19 41.298 309
+
+# Stratholme
+.go xyz 3395.09 -3380.25 142.702 329
+.go xyz 4044.34 -3339.27 115.060 329
 ```
