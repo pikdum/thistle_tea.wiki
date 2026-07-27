@@ -107,3 +107,25 @@ Inside dungeons:
 # Ragefire Chasm
 .go xyz -8.23 -43.26 -21.81 389
 ```
+
+Major cities:
+
+```markdown
+# Stormwind
+.go xyz -8913.23 554.63 93.79 0
+
+# Ironforge
+.go xyz -4981.25 -881.54 501.66 0
+
+# Darnassus
+.go xyz 9948.55 2413.59 1327.23 1
+
+# Orgrimmar
+.go xyz 1502.71 -4415.42 21.55 1
+
+# Undercity
+.go xyz 1586.48 239.56 -52.15 0
+
+# Thunder Bluff
+.go xyz -1285.42 176.52 129.99 1
+```
